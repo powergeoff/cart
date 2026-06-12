@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#2e7d32"/>
+  <!-- cart body -->
+  <path d="M152 168h208l-32 144H184L152 168z" fill="none" stroke="white" stroke-width="20" stroke-linejoin="round"/>
+  <!-- cart handle -->
+  <polyline points="120,136 152,168" stroke="white" stroke-width="20" stroke-linecap="round"/>
+  <!-- pole from handle to left -->
+  <line x1="88" y1="120" x2="120" y2="136" stroke="white" stroke-width="20" stroke-linecap="round"/>
+  <!-- wheels -->
+  <circle cx="200" cy="356" r="22" fill="white"/>
+  <circle cx="312" cy="356" r="22" fill="white"/>
+</svg>

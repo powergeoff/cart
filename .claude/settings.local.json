@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npx playwright *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5199/)",
+      "Read(//usr/local/lib/node_modules/playwright/**)",
+      "Bash(node -e \"const p=require\\('/usr/local/lib/node_modules/playwright'\\); console.log\\(Object.keys\\(p\\)\\)\")",
+      "Bash(firebase deploy *)",
+      "Bash(curl -s \"https://cart-8092e.web.app/items\" -o /dev/null -w \"%{http_code}\")"
+    ]
+  }
+}

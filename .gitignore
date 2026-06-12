@@ -12,9 +12,6 @@ dist
 dist-ssr
 *.local
 
-# Firebase emulator data
-emulator-data
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
